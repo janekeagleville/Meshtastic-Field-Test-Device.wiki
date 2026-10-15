@@ -4,6 +4,10 @@ Aplikacja jest stworzona dla zestawu: Radio - Heltec Tracker V1.1 oraz taniego w
 
 Schemat połączenia płytek znajduje się w pliku .SVG
 
+Zasilanie przez płytkę ESP32-2432S028 - z niej ze złącz VIN i GND zasilanie idzie na 5V i GND na płytce Heltec Tracker V1.1
+
+Mapa - Mazowsze + Warszawa i okolice. Można podłożyć mape Twojego regionu.
+
 # Meshtastic Mazowsze — CYD Field Tester
 
 Firmware dla CYD ESP32-2432S028 połączonego przez UART z Heltec Wireless Tracker.
