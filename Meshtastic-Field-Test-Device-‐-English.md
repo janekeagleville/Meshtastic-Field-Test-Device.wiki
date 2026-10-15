@@ -1,4 +1,4 @@
-<img width="4032" height="3024" alt="36EE4DE6-BC3D-4917-8905-9DA23AC2EC58_1_201_a" src="https://github.com/user-attachments/assets/9c83f20d-2cce-4b23-b5f1-f99fb9538e49" />
+
 
 # Meshtastic Mazowsze — CYD Field Tester
 
